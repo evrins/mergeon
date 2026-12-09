@@ -19,7 +19,9 @@ use gpui_kit::{
 use gpui_kit::{ParentElement as _, Styled as _};
 use mergeon_app::shell::DialogRequest;
 use mergeon_app::testing::{RecordingLauncher, RecordingUiHost, TestBackend};
-use mergeon_app::{ActionDialogMode, AddRepository, AppEvent, AppModel, RemoteAction, WindowRequest};
+use mergeon_app::{
+    ActionDialogMode, AddRepository, AppEvent, AppModel, RemoteAction, WindowRequest,
+};
 use mergeon_model::command_palette::PaletteKind;
 use mergeon_model::keyboard_shortcuts::ShortcutAction;
 use mergeon_model::workspace_tabs::{FileTabDescriptor, WorkspaceSection};
